@@ -1,0 +1,8 @@
+# Editor files and directories
+.idea/
+.zed/
+.vscode/
+
+# build files
+build/
+cmake-build-debug/
