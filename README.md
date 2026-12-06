@@ -7,5 +7,5 @@ and viewing it from there.
 #### Usage
 To use the CLI tool:
 ```
-d2t /path/to/your/directory
+d2t path/to/your/directory/
 ```
